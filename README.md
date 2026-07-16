@@ -3,7 +3,6 @@
 ![Python](https://img.shields.io/badge/Python-3.11-blue)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-2.20-orange)
 ![Deep Learning](https://img.shields.io/badge/Deep%20Learning-CNN-red)
-![License](https://img.shields.io/badge/License-MIT-green)
 
 ---
 
@@ -57,7 +56,6 @@ Animal-Image-Classification-CNN/
 ├── plot_metrics.py
 ├── history.json
 ├── requirements.txt
-└── .gitignore
 ```
 
 ---
