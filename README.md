@@ -128,12 +128,6 @@ The model consists of:
 
 ---
 
-# 📷 Sample Prediction
-
-![Prediction](image.png)
-
----
-
 # 📈 Accuracy Graph
 
 ![Accuracy](results/accuracy.png)
